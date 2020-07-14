@@ -3,7 +3,7 @@ Welcome to the Madgiraffestudios.com wiki!
 
 # **Dev Process for getting issues merged to main**
 
-**## #Creating a Branch for the project:**
+## **## #Creating a Branch for the project:**
 
 - Clone the repository
 - Do a git pull from main if your local machine is not up to date with what is in main currently
