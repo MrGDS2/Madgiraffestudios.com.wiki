@@ -35,3 +35,10 @@ Welcome to the Madgiraffestudios.com wiki!
 - Once you're done making your comments on the file, click on "finish review" on the top right corner and submit
 - You can also click "Approve" so that the request can be merged to "main" or even select "Request changes"
 - All done
+
+
+
+
+
+GIT:
+git push --set-upstream origin tmp/about-section
